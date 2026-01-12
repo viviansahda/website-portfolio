@@ -1,0 +1,14 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.contact {
+  display: flex;
+  gap: 30px;
+}
+
+.item {
+  background: #ffd27a;
+  padding: 30px;
+  text-align: center;
+}
